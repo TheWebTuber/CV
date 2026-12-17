@@ -27,6 +27,7 @@ const copy = {
   ],
   heroLink: ["Explore my projects", "Bekijk mijn projecten"],
   heroContact: ["Get in touch", "Neem contact op"],
+  downloadCv: ["Download Dutch CV (PDF)", "Download cv (PDF)"],
   availability: [
     "Seeking an HBO-ICT work placement from February 2027",
     "Op zoek naar een HBO-ICT-meewerkstage vanaf februari 2027",
