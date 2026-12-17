@@ -27,7 +27,7 @@ const copy = {
   ],
   heroLink: ["Explore my projects", "Bekijk mijn projecten"],
   heroContact: ["Get in touch", "Neem contact op"],
-  downloadCv: ["Download Dutch CV (PDF)", "Download cv (PDF)"],
+  downloadCv: ["Download CV (PDF)", "Download cv (PDF)"],
   availability: [
     "Seeking an HBO-ICT work placement from February 2027",
     "Op zoek naar een HBO-ICT-meewerkstage vanaf februari 2027",
@@ -188,6 +188,8 @@ const copy = {
 };
 const switcher = document.querySelector(".languages");
 const buttons = [...switcher.querySelectorAll("button[data-lang]")];
+const cvDownload = document.querySelector('[data-copy="downloadCv"]');
+
 function switchLanguage(language) {
   const index = language === "nl" ? 1 : 0;
   document.documentElement.lang = language;
@@ -200,6 +202,8 @@ function switchLanguage(language) {
   for (const element of document.querySelectorAll("[data-meta]")) {
     element.content = copy[element.dataset.meta][index];
   }
+  cvDownload.href = `assets/cv/atsada-late-cv-${language}.pdf`;
+  cvDownload.hreflang = language;
   for (const button of buttons) {
     button.setAttribute(
       "aria-pressed",
